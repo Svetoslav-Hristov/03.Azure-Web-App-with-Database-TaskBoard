@@ -367,3 +367,10 @@ TestResults/
 *.trx
 *.xml
 coverage/
+
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+
+
